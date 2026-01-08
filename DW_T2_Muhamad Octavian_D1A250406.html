@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendataan Mahasiswa Sistem Informasi</title>
+    <style>
+        body { 
+            font-family: Arial, Helvetica, sans-serif  ;
+            background-color: black;    
+            display: flex;
+            justify-content: center;
+            margin: 20px;
+        }
+
+        .container {
+            background: #fff;
+            padding: 20px 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,2);
+            width: 500px;
+         }
+
+         h2{
+            text-align: center;
+            text-transform: uppercase;
+         }
+
+         table {
+            width: 100%;
+            margin-top: 10px;
+         }
+         td{
+            padding: 5px;
+            vertical-align: top;
+         }
+         .logo img {
+            width: 150px;
+         }
+         .button {
+            text-align: center;
+            margin-top: 15px;
+         }
+         input[type="text"], input[type="pasword"], input[type="date"], select, textarea{
+            width: 95%;
+            padding:6px;
+            border:1px solid #aaa;
+         }
+         input[type="submit"],input[type="reset"]{
+            padding: 8px 20px;
+            border: none;
+            border-radius:6px;
+            cursor: pointer;
+            margin: 5px;
+         }
+         input[type="submit"]{
+            background-color: #4caf50;
+            color: #fff;
+         }
+         input[type="reset"] {
+            background-color: #444;
+            color: #fff;
+         }
+
+         </style>
+</head>
+<body>
+<div class="container">
+    <h2>FORM PENDATAAN MAHASISWA SISTEM INFORMASI</h2>
+<div class="logo"> 
+   <center>
+  <Img src="logo unsub.png">
+  </center>
+  </div>
+  <form action="#" method="post">
+    <table>
+        <tr>
+            <td>Nomor Pokok Mahasiswa</td>
+            <td>:</td>
+            <td><input type="text" name="npm" required></td>
+        </tr>
+        <tr>
+            <td>Nama Mahasiswa</td>
+            <td>:</td>
+            <td><input type="text" name="nama" required></td>
+        <tr>
+         <td> Alamat</td>
+         <td>:</td>
+         <td><textarea name="Alamat" rows="3"></textarea></td>
+         <tr>
+            <td>Tempat, tanggal lahir</td>
+            <td>:</td>
+            <td>
+               <input type="text" name="tempat" placeholder="tempat">
+               <input type="date" name="tanggal">
+            </td>
+         </tr>
+        <tr>
+         <td>Password</td>
+         <td>:</td>
+         <td><input type="Password" name="Password"></td>
+        </tr>
+        <tr>
+         <td>Retype password</td>
+         <td>:</td>
+         <td><input type="password" name="Retype password" required></td>
+        </tr>
+        <tr>
+         <td>Jenis Kelamin</td>
+         <td>;</td>
+         <td>
+            <input type="radio" name="jk" value="pria">Pria
+            <input type="radio" name="jk" value="wanita">Wanita
+         </td>
+        </tr>
+        <tr>
+         <td>Hobi</td>
+         <td>:</td>
+         <td>
+            <input type="checkbox" name="Hobi" value="Gym">GYM
+            <input type="checkbox" name="hobi" value="Membaca"> Membaca
+            <input type="checkbox" name="hobi" value="Memancing"> Memancing
+            <input type="checkbox" name="hobi" value="dll"> dll
+         </td>
+        </tr>
+
+        </table>
+        <div class="button">
+         <input type="submit" name="kirim" value="kirim">
+         <input type="reset" name="reset" value="reset">
+        </div>
+        </div>
+
+        </tr>
+    
+  
